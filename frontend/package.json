@@ -1,0 +1,17 @@
+{
+  "name": "taskcampus-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:css && npm run build:ts",
+    "build:css": "tailwindcss -i ./src/styles/input.css -o ./dist/styles.css --minify",
+    "build:ts": "tsc",
+    "watch:css": "tailwindcss -i ./src/styles/input.css -o ./dist/styles.css --watch",
+    "watch:ts": "tsc --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.0"
+  }
+}
